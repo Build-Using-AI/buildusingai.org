@@ -1,10 +1,18 @@
 # buildusingai.org
 
-Source for [buildusingai.org](https://buildusingai.org) — the home page and lesson decks for the **Build Using AI** community (DFW).
+Source for **[buildusingai.org](https://buildusingai.org)** — the home page and lesson decks for the **Build Using AI** community (DFW).
+
+[![pages-build-deployment](https://github.com/Build-Using-AI/buildusingai.org/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/Build-Using-AI/buildusingai.org/actions/workflows/pages/pages-build-deployment)
 
 - Plain HTML + CSS landing page in `index.html`
 - Lesson decks under `content/lessons/`, each rendered live in the browser via [slidetime](https://github.com/Build-Using-AI/slidetime)
-- Hosted on GitHub Pages with `CNAME` → `buildusingai.org`
+- Hosted on GitHub Pages with `CNAME` → `buildusingai.org`, DNS on Cloudflare (apex unproxied), Let's Encrypt cert via GitHub Pages
+
+## Lessons
+
+| # | Title | Path |
+|---|---|---|
+| 01 | AI Glossary in Action | [`content/lessons/1-ai-glossary-in-action/`](content/lessons/1-ai-glossary-in-action/) |
 
 ## Community
 
