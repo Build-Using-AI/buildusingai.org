@@ -40,8 +40,7 @@ a:hover { text-decoration: underline; }
   letter-spacing: -0.01em;
 }
 .wordmark:hover { text-decoration: none; }
-.wordmark .mark { width: 28px; height: 28px; color: var(--ink); }
-.wordmark .mark .accent { fill: var(--accent); }
+.wordmark .mark { width: 28px; height: 28px; display: block; border-radius: 6px; }
 .wordmark .dot { color: var(--accent); }
 
 /* Main layout */
